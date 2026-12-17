@@ -1,10 +1,23 @@
 # Pilotwings SNES Native PC Recompilation
 
+<p align="center"><img src="docs/media/banner.svg" alt="Pilotwings  Recomp" width="100%"></p>
+
+<p align="center">
+  <img alt="original: SNES" src="https://img.shields.io/badge/original-SNES-7664a7?style=flat-square">
+  <img alt="target: Windows x64" src="https://img.shields.io/badge/target-Windows%20x64-526d85?style=flat-square">
+  <img alt="published binary: Windows x64" src="https://img.shields.io/badge/published%20binary-Windows%20x64-0078D4?style=flat-square">
+  <a href="https://github.com/RetroPortingToolKit/snesrecomp"><img alt="framework: SNESRecomp" src="https://img.shields.io/badge/framework-SNESRecomp-526d85?style=flat-square"></a>
+  <a href="LICENSE"><img alt="project license: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/project%20license-PolyForm%20Noncommercial%201.0.0-506779?style=flat-square"></a>
+  <img alt="status: Preview" src="https://img.shields.io/badge/status-Preview-b38a42?style=flat-square">
+  <a href="https://github.com/Zaxaerith/PilotwingsRecomp/releases"><img alt="Published release (including previews)" src="https://img.shields.io/github/v/release/Zaxaerith/PilotwingsRecomp?style=flat-square&amp;include_prereleases"></a>
+</p>
+<p align="center"><a href="https://github.com/Zaxaerith/PilotwingsRecomp/releases">Downloads &amp; releases</a> · <a href="https://github.com/Zaxaerith/PilotwingsRecomp/issues">Issues</a> · <a href="LICENSE">License</a></p>
+<p align="center">Unofficial project · Bring your own legally obtained ROM · See verified scope below</p>
+
+---
+
 A native Windows x64 PC port and static binary recompilation of **Pilotwings** (SNES 1990 USA), powered by [SNESRecomp](https://github.com/RetroPortingToolKit/snesrecomp) Ahead-Of-Time (AOT) binary translation, an extended NEC µPD77C25 (DSP-1) High-Level Emulation (HLE) 3D mathematical coprocessor pipeline, and the official [recomp-ui](https://github.com/mstan/recomp-ui) graphical launcher.
 
-[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-blue.svg)](LICENSE)
-[![Platform: Windows x64](https://img.shields.io/badge/Platform-Windows%20x64-0078D6.svg)](#system-requirements)
-[![Release: v0.1.0-preview](https://img.shields.io/badge/Release-v0.1.0--preview-brightgreen.svg)](#quick-start-guide-players)
 
 ---
 
